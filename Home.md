@@ -39,14 +39,14 @@ This library provides a wide range of mathematical and statistical tools impleme
 - **[Data Processing](Data-Processing)** - Data loading, preprocessing, and transformation
 
 ### Reference
-- **[API Quick Reference](API-Quick-Reference.md)** - Common operations and classes
-- **[Examples Catalog](Examples-Catalog.md)** - Complete list of working examples
-- **[Mathematical Functions](Mathematical-Functions.md)** - Special functions and utilities
+- **[API Quick Reference](API-Quick-Reference)** - Common operations and classes
+- **[Examples Catalog](Examples-Catalog)** - Complete list of working examples
+- **[Mathematical Functions](Mathematical-Functions)** - Special functions and utilities
 
 ### Development
-- **[Contributing Guidelines](Contributing.md)** - How to contribute to the project
-- **[Architecture Overview](Architecture.md)** - Design patterns and structure
-- **[MkDocs Usage](MkDocs-Usage.md)** - Build and serve documentation locally
+- **[Contributing Guidelines](Contributing)** - How to contribute to the project
+- **[Architecture Overview](Architecture)** - Design patterns and structure
+- **[MkDocs Usage](MkDocs-Usage)** - Build and serve documentation locally
 
 ## 🔗 External Resources
 
