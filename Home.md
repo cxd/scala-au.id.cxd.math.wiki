@@ -26,17 +26,17 @@ This library provides a wide range of mathematical and statistical tools impleme
 ## 📚 Documentation
 
 ### Getting Started
-- **[Getting Started Guide](Getting-Started.md)** - Installation, building, and first steps
-- **[Quick Start Examples](Quick-Start-Examples.md)** - Jump right in with code examples
+- **[Getting Started Guide](Getting-Started)** - Installation, building, and first steps
+- **[Quick Start Examples](Quick-Start-Examples)** - Jump right in with code examples
 
 ### Core Modules
-- **[Probability Distributions](Probability-Distributions.md)** - Complete guide to distributions
-- **[Statistical Tests](Statistical-Tests.md)** - Hypothesis testing and inference
-- **[Regression Methods](Regression-Methods.md)** - Linear and logistic regression
-- **[Neural Networks](Neural-Networks.md)** - Building and training neural networks
-- **[Text Processing](Text-Processing.md)** - NLP and text analysis tools
-- **[Multivariate Analysis](Multivariate-Analysis.md)** - PCA, discriminant analysis, clustering
-- **[Data Processing](Data-Processing.md)** - Data loading, preprocessing, and transformation
+- **[Probability Distributions](Probability-Distributions)** - Complete guide to distributions
+- **[Statistical Tests](Statistical-Tests)** - Hypothesis testing and inference
+- **[Regression Methods](Regression-Methods)** - Linear and logistic regression
+- **[Neural Networks](Neural-Networks)** - Building and training neural networks
+- **[Text Processing](Text-Processing)** - NLP and text analysis tools
+- **[Multivariate Analysis](Multivariate-Analysis)** - PCA, discriminant analysis, clustering
+- **[Data Processing](Data-Processing)** - Data loading, preprocessing, and transformation
 
 ### Reference
 - **[API Quick Reference](API-Quick-Reference.md)** - Common operations and classes
