@@ -161,22 +161,22 @@ sbt examples/test
 sbt "examples/testOnly au.id.cxd.math.example.probability.regression.ExampleCarsStopDist"
 ```
 
-See the [Examples Catalog](Examples-Catalog.md) for a complete list.
+See the [Examples Catalog](Examples-Catalog) for a complete list.
 
 ## Next Steps
 
-- **[Quick Start Examples](Quick-Start-Examples.md)** - More code examples
-- **[Probability Distributions](Probability-Distributions.md)** - Learn about available distributions
-- **[Regression Methods](Regression-Methods.md)** - Explore regression techniques
-- **[Neural Networks](Neural-Networks.md)** - Build neural networks
-- **[API Quick Reference](API-Quick-Reference.md)** - Common operations reference
+- **[Quick Start Examples](Quick-Start-Examples)** - More code examples
+- **[Probability Distributions](Probability-Distributions)** - Learn about available distributions
+- **[Regression Methods](Regression-Methods)** - Explore regression techniques
+- **[Neural Networks](Neural-Networks)** - Build neural networks
+- **[API Quick Reference](API-Quick-Reference)** - Common operations reference
 
 ## Getting Help
 
 - Check the [API Documentation](https://cxd.github.io/scala-au.id.cxd.math/latest/math/api/index.html)
-- Browse the [Examples Catalog](Examples-Catalog.md)
+- Browse the [Examples Catalog](Examples-Catalog)
 - Open an issue on [GitHub](https://github.com/cxd/scala-au.id.cxd.math/issues)
 
 ---
 
-[← Back to Home](Home.md)
+[← Back to Home](Home)

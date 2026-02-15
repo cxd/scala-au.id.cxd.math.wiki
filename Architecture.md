@@ -356,7 +356,7 @@ Examples in `examples/` serve as integration tests.
 
 ## Future Improvements
 
-See [TODOs.md](TODOs.md) for planned work.
+See [TODOs.md](TODOs) for planned work.
 
 ### Potential Enhancements
 
@@ -389,7 +389,7 @@ See [TODOs.md](TODOs.md) for planned work.
 
 ## Contributing
 
-See [Contributing.md](Contributing.md) for guidelines on extending the architecture.
+See [Contributing.md](Contributing) for guidelines on extending the architecture.
 
 ## References
 
@@ -403,4 +403,4 @@ See [Contributing.md](Contributing.md) for guidelines on extending the architect
 
 ---
 
-[← Back to Home](Home.md)
+[← Back to Home](Home)

@@ -383,11 +383,11 @@ println(f"Required sample size per group: ${requiredN.ceil.toInt}")
 
 ## See Also
 
-- [Probability Distributions](Probability-Distributions.md) - Understanding test distributions
-- [Multivariate Analysis](Multivariate-Analysis.md) - Multivariate methods
-- [Examples Catalog](Examples-Catalog.md) - Working examples
-- [API Quick Reference](API-Quick-Reference.md) - Quick lookup
+- [Probability Distributions](Probability-Distributions) - Understanding test distributions
+- [Multivariate Analysis](Multivariate-Analysis) - Multivariate methods
+- [Examples Catalog](Examples-Catalog) - Working examples
+- [API Quick Reference](API-Quick-Reference) - Quick lookup
 
 ---
 
-[← Back to Home](Home.md)
+[← Back to Home](Home)

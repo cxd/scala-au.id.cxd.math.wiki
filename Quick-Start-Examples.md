@@ -408,12 +408,12 @@ println(f"Prediction: $predMean%.2f ± ${math.sqrt(predVar)}%.2f")
 
 ## Next Steps
 
-- **[Probability Distributions](Probability-Distributions.md)** - Complete distribution reference
-- **[Statistical Tests](Statistical-Tests.md)** - Detailed testing procedures
-- **[Regression Methods](Regression-Methods.md)** - Advanced regression techniques
-- **[Neural Networks](Neural-Networks.md)** - Deep learning guide
-- **[Examples Catalog](Examples-Catalog.md)** - Browse all available examples
+- **[Probability Distributions](Probability-Distributions)** - Complete distribution reference
+- **[Statistical Tests](Statistical-Tests)** - Detailed testing procedures
+- **[Regression Methods](Regression-Methods)** - Advanced regression techniques
+- **[Neural Networks](Neural-Networks)** - Deep learning guide
+- **[Examples Catalog](Examples-Catalog)** - Browse all available examples
 
 ---
 
-[← Back to Home](Home.md)
+[← Back to Home](Home)

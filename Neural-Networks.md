@@ -516,11 +516,11 @@ for (i <- 0 until X.rows) {
 
 ## See Also
 
-- [Regression Methods](Regression-Methods.md) - Linear regression alternatives
-- [Examples Catalog](Examples-Catalog.md) - Neural network examples
-- [Data Processing](Data-Processing.md) - Preparing data for training
-- [API Quick Reference](API-Quick-Reference.md) - Quick API lookup
+- [Regression Methods](Regression-Methods) - Linear regression alternatives
+- [Examples Catalog](Examples-Catalog) - Neural network examples
+- [Data Processing](Data-Processing) - Preparing data for training
+- [API Quick Reference](API-Quick-Reference) - Quick API lookup
 
 ---
 
-[← Back to Home](Home.md)
+[← Back to Home](Home)

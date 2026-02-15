@@ -408,15 +408,15 @@ Want to add your own example?
 3. Add documentation
 4. Submit a pull request
 
-See [Contributing Guidelines](Contributing.md) for details.
+See [Contributing Guidelines](Contributing) for details.
 
 ## See Also
 
-- [Quick Start Examples](Quick-Start-Examples.md) - Code snippets
-- [API Quick Reference](API-Quick-Reference.md) - API lookup
-- [Probability Distributions](Probability-Distributions.md) - Distribution examples
-- [Regression Methods](Regression-Methods.md) - Regression examples
+- [Quick Start Examples](Quick-Start-Examples) - Code snippets
+- [API Quick Reference](API-Quick-Reference) - API lookup
+- [Probability Distributions](Probability-Distributions) - Distribution examples
+- [Regression Methods](Regression-Methods) - Regression examples
 
 ---
 
-[← Back to Home](Home.md)
+[← Back to Home](Home)

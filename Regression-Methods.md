@@ -478,12 +478,12 @@ For complex, non-linear relationships:
 
 ## See Also
 
-- [Probability Distributions](Probability-Distributions.md) - Distributions in regression
-- [Statistical Tests](Statistical-Tests.md) - Testing regression assumptions
-- [Neural Networks](Neural-Networks.md) - Non-linear regression
-- [Examples Catalog](Examples-Catalog.md) - Working regression examples
-- [Data Processing](Data-Processing.md) - Preparing data for regression
+- [Probability Distributions](Probability-Distributions) - Distributions in regression
+- [Statistical Tests](Statistical-Tests) - Testing regression assumptions
+- [Neural Networks](Neural-Networks) - Non-linear regression
+- [Examples Catalog](Examples-Catalog) - Working regression examples
+- [Data Processing](Data-Processing) - Preparing data for regression
 
 ---
 
-[← Back to Home](Home.md)
+[← Back to Home](Home)

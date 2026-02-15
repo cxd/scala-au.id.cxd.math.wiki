@@ -784,11 +784,11 @@ def extractTopics(lsi: LatentSemanticIndex,
 
 ## See Also
 
-- [Multivariate Analysis](Multivariate-Analysis.md) - SVD and dimensionality reduction
-- [Examples Catalog](Examples-Catalog.md) - LSI examples
-- [API Quick Reference](API-Quick-Reference.md) - Quick syntax lookup
-- [Data Processing](Data-Processing.md) - Data loading and preprocessing
+- [Multivariate Analysis](Multivariate-Analysis) - SVD and dimensionality reduction
+- [Examples Catalog](Examples-Catalog) - LSI examples
+- [API Quick Reference](API-Quick-Reference) - Quick syntax lookup
+- [Data Processing](Data-Processing) - Data loading and preprocessing
 
 ---
 
-[← Back to Home](Home.md)
+[← Back to Home](Home)

@@ -547,11 +547,11 @@ wcssValues.foreach { case (k, wcss) =>
 
 ## See Also
 
-- [Statistical Tests](Statistical-Tests.md) - MANOVA, multivariate normality
-- [Data Processing](Data-Processing.md) - Standardization and preprocessing
-- [Examples Catalog](Examples-Catalog.md) - Working examples
-- [API Quick Reference](API-Quick-Reference.md) - Quick syntax lookup
+- [Statistical Tests](Statistical-Tests) - MANOVA, multivariate normality
+- [Data Processing](Data-Processing) - Standardization and preprocessing
+- [Examples Catalog](Examples-Catalog) - Working examples
+- [API Quick Reference](API-Quick-Reference) - Quick syntax lookup
 
 ---
 
-[← Back to Home](Home.md)
+[← Back to Home](Home)

@@ -332,11 +332,11 @@ val posteriorMean = posterior.mean()
 
 ## See Also
 
-- [Statistical Tests](Statistical-Tests.md) - Using distributions for hypothesis testing
-- [Regression Methods](Regression-Methods.md) - Distributions in regression models
-- [API Quick Reference](API-Quick-Reference.md) - Quick lookup of common operations
-- [Examples Catalog](Examples-Catalog.md) - Working code examples
+- [Statistical Tests](Statistical-Tests) - Using distributions for hypothesis testing
+- [Regression Methods](Regression-Methods) - Distributions in regression models
+- [API Quick Reference](API-Quick-Reference) - Quick lookup of common operations
+- [Examples Catalog](Examples-Catalog) - Working code examples
 
 ---
 
-[← Back to Home](Home.md)
+[← Back to Home](Home)

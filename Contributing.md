@@ -63,7 +63,7 @@ Help others learn by contributing examples:
 - Provide visualizations
 - Write tutorials combining multiple features
 
-See [Examples Catalog](Examples-Catalog.md) for existing examples.
+See [Examples Catalog](Examples-Catalog) for existing examples.
 
 ### 4. Submit Code
 
@@ -426,4 +426,4 @@ Every contribution, no matter how small, is appreciated. Thank you for helping i
 
 ---
 
-[← Back to Home](Home.md)
+[← Back to Home](Home)

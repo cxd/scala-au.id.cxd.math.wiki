@@ -913,12 +913,12 @@ val corMatrix = Cor(normalized)  // Already normalized
 
 ## See Also
 
-- [Probability Distributions](Probability-Distributions.md) - Using these functions in distributions
-- [Statistical Tests](Statistical-Tests.md) - Tests using special functions
-- [Data Processing](Data-Processing.md) - Preprocessing before distance calculations
-- [Multivariate Analysis](Multivariate-Analysis.md) - Covariance and correlation in PCA
-- [API Quick Reference](API-Quick-Reference.md) - Quick syntax lookup
+- [Probability Distributions](Probability-Distributions) - Using these functions in distributions
+- [Statistical Tests](Statistical-Tests) - Tests using special functions
+- [Data Processing](Data-Processing) - Preprocessing before distance calculations
+- [Multivariate Analysis](Multivariate-Analysis) - Covariance and correlation in PCA
+- [API Quick Reference](API-Quick-Reference) - Quick syntax lookup
 
 ---
 
-[← Back to Home](Home.md)
+[← Back to Home](Home)

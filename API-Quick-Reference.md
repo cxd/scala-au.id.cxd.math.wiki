@@ -488,12 +488,12 @@ import au.id.cxd.math.model.cluster._
 
 ## See Also
 
-- [Getting Started](Getting-Started.md) - Installation and basics
-- [Probability Distributions](Probability-Distributions.md) - Detailed distribution guide
-- [Regression Methods](Regression-Methods.md) - Regression techniques
-- [Neural Networks](Neural-Networks.md) - Deep learning guide
-- [Examples Catalog](Examples-Catalog.md) - Working examples
+- [Getting Started](Getting-Started) - Installation and basics
+- [Probability Distributions](Probability-Distributions) - Detailed distribution guide
+- [Regression Methods](Regression-Methods) - Regression techniques
+- [Neural Networks](Neural-Networks) - Deep learning guide
+- [Examples Catalog](Examples-Catalog) - Working examples
 
 ---
 
-[← Back to Home](Home.md)
+[← Back to Home](Home)

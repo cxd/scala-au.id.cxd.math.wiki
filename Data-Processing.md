@@ -847,12 +847,12 @@ println(s"Found ${outlierIndices.length} outliers")
 
 ## See Also
 
-- [Multivariate Analysis](Multivariate-Analysis.md) - PCA and dimensionality reduction
-- [Regression Methods](Regression-Methods.md) - Using processed data for regression
-- [Neural Networks](Neural-Networks.md) - Deep learning with preprocessed data
-- [Text Processing](Text-Processing.md) - Text-specific preprocessing
-- [API Quick Reference](API-Quick-Reference.md) - Quick syntax lookup
+- [Multivariate Analysis](Multivariate-Analysis) - PCA and dimensionality reduction
+- [Regression Methods](Regression-Methods) - Using processed data for regression
+- [Neural Networks](Neural-Networks) - Deep learning with preprocessed data
+- [Text Processing](Text-Processing) - Text-specific preprocessing
+- [API Quick Reference](API-Quick-Reference) - Quick syntax lookup
 
 ---
 
-[← Back to Home](Home.md)
+[← Back to Home](Home)
